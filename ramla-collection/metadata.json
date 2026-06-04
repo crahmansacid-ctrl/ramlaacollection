@@ -1,0 +1,6 @@
+{
+  "name": "Ramla Collection",
+  "description": "A modern, responsive e-commerce website for Ramla Collection sneakers, featuring product listings, shopping cart, checkout, admin dashboard, and Google Sheets integration for order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
